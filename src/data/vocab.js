@@ -1,0 +1,217 @@
+/* ============================================================
+   СЛОВАРЬ ПО ТЕМАМ КОДИФИКАТОРА ЕГЭ (уровень B2)
+   Формат: [word, IPA, перевод, пример, перевод примера, тип]
+   типы: w — слово, p — фразовый глагол, c — коллокация
+   ============================================================ */
+window.EGE_DATA = window.EGE_DATA || {};
+
+window.EGE_DATA.vocab = [
+  {
+    id: 'daily',
+    title: 'Повседневная жизнь и семья',
+    icon: '🏠',
+    subtitle: 'Распорядок дня, дом, отношения, быт',
+    words: [
+      ['routine', '/ruːˈtiːn/', 'распорядок дня, рутина', 'Many teenagers find it difficult to stick to a daily routine.', 'Многим подросткам трудно придерживаться распорядка дня.', 'w'],
+      ['chore', '/tʃɔː(r)/', 'домашняя обязанность, рутинная работа', 'According to the survey, 40% of teenagers do household chores every day.', 'Согласно опросу, 40% подростков выполняют домашние обязанности каждый день.', 'w'],
+      ['take after', '/teɪk ˈɑːftə(r)/', 'быть похожим на (члена семьи)', 'I take after my mother: we are both sociable and patient.', 'Я похож на маму: мы оба общительные и терпеливые.', 'p'],
+      ['get on well with', '/ɡet ɒn ˈwel wɪð/', 'хорошо ладить с кем-либо', 'I get on well with my younger brother, although we sometimes argue.', 'Я хорошо лажу с младшим братом, хотя мы иногда спорим.', 'p'],
+      ['do the washing-up', '/duː ðə ˈwɒʃɪŋ ʌp/', 'мыть посуду', 'In my family, I usually do the washing-up after dinner.', 'В моей семье я обычно мою посуду после ужина.', 'c'],
+      ['tidy up', '/ˈtaɪdi ʌp/', 'убираться, приводить в порядок', 'I tidy up my room every Saturday morning.', 'Я убираю свою комнату каждое субботу утром.', 'p'],
+      ['household', '/ˈhaʊshəʊld/', 'домохозяйство; домашний', 'The table shows how much time members of a household spend on different activities.', 'Таблица показывает, сколько времени члены домохозяйства тратят на разные занятия.', 'w'],
+      ['generation gap', '/ˌdʒenəˈreɪʃn ɡæp/', 'разрыв поколений, непонимание между поколениями', 'A generation gap often makes it hard for teenagers and their parents to agree on rules.', 'Разрыв поколений часто мешает подросткам и их родителям договориться о правилах.', 'c'],
+      ['supportive', '/səˈpɔːtɪv/', 'поддерживающий, понимающий', 'It is important that parents are supportive when a teenager faces difficulties.', 'Важно, чтобы родители поддерживали подростка, когда тот сталкивается с трудностями.', 'w'],
+      ['look after', '/lʊk ˈɑːftə(r)/', 'присматривать за, заботиться о', 'Older children often have to look after their younger siblings.', 'Старшим детям часто приходится присматривать за младшими братьями и сёстрами.', 'p'],
+      ['rely on', '/rɪˈlaɪ ɒn/', 'полагаться на', 'Many people rely on their families for emotional support.', 'Многие люди полагаются на свои семьи в эмоциональной поддержке.', 'p'],
+      ['run errands', '/rʌn ˈerəndz/', 'выполнять мелкие поручения', 'My parents often ask me to run errands, such as going to the bank or post office.', 'Родители часто просят меня выполнить поручения, например сходить в банк или на почту.', 'c'],
+      ['time-consuming', '/ˈtaɪm kənsjuːmɪŋ/', 'отнимающий много времени', 'Doing the shopping can be time-consuming if you do not plan a list.', 'Поход за покупками может отнимать много времени, если не составить список.', 'w'],
+      ['responsibility', '/rɪˌspɒnsəˈbɪləti/', 'ответственность, обязанность', 'Sharing household responsibilities teaches children to be independent.', 'Распределение домашних обязанностей учит детей быть самостоятельными.', 'w'],
+      ['make a mess', '/meɪk ə ˈmes/', 'устроить беспорядок', 'My little nephew always makes a mess in the living room.', 'Мой маленький племянник всегда устраивает беспорядок в гостиной.', 'c'],
+      ['put off', '/pʊt ɒf/', 'откладывать (на потом)', 'I often put off my homework until the evening, which is a bad habit.', 'Я часто откладываю домашнюю работу до вечера, и это плохая привычка.', 'p'],
+      ['valuable', '/ˈvæljuəbl/', 'ценный, полезный', 'Living with a large family gives you valuable skills in communication.', 'Жизнь в большой семье даёт ценные навыки общения.', 'w'],
+      ['in the long run', '/ɪn ðə ˌlɒŋ ˈrʌn/', 'в долгосрочной перспективе', 'Learning to manage time at home is useful in the long run.', 'Умение организовать время дома полезно в долгосрочной перспективе.', 'c']
+    ]
+  },
+  {
+    id: 'health',
+    title: 'Здоровье и спорт',
+    icon: '🏃',
+    subtitle: 'ЗОЖ, спорт, питание, вредные привычки',
+    words: [
+      ['work out', '/wɜːk aʊt/', 'тренироваться, заниматься спортом', 'People who work out at least three times a week feel more energetic.', 'Люди, которые тренируются хотя бы три раза в неделю, чувствуют себя более энергичными.', 'p'],
+      ['balanced diet', '/ˌbælənst ˈdaɪət/', 'сбалансированное питание', 'A balanced diet includes plenty of fruit, vegetables and whole grains.', 'Сбалансированное питание включает много фруктов, овощей и цельных злаков.', 'c'],
+      ['give up', '/ɡɪv ʌp/', 'бросать (привычку), отказываться', 'It is hard to give up fast food because it is cheap and tasty.', 'Трудно отказаться от фастфуда, потому что он дешёвый и вкусный.', 'p'],
+      ['injury', '/ˈɪndʒəri/', 'травма, повреждение', 'The swimmer missed the competition because of a knee injury.', 'Пловец пропустил соревнование из-за травмы колена.', 'w'],
+      ['take up', '/teɪk ʌp/', 'начать заниматься (спортом, хобби)', 'I decided to take up jogging to improve my fitness.', 'Я решил начать бегать, чтобы улучшить свою физическую форму.', 'p'],
+      ['well-being', '/ˈwel biːɪŋ/', 'благополучие, хорошее самочувствие', 'Regular physical activity has a positive effect on mental well-being.', 'Регулярная физическая активность положительно влияет на психологическое благополучие.', 'w'],
+      ['suffer from', '/ˈsʌfər frɒm/', 'страдать от', 'Many students suffer from stress during the exam period.', 'Многие ученики страдают от стресса в период экзаменов.', 'p'],
+      ['obesity', '/əʊˈbiːsəti/', 'ожирение', 'The number of children with obesity has increased over the last decade.', 'За последнее десятилетие число детей с ожирением выросло.', 'w'],
+      ['keep fit', '/kiːp ˈfɪt/', 'поддерживать хорошую физическую форму', 'Walking to school every day helps me keep fit.', 'Ежедневная ходьба в школу помогает мне поддерживать форму.', 'c'],
+      ['chronic', '/ˈkrɒnɪk/', 'хронический, затяжной', 'Lack of sleep can lead to chronic fatigue and poor concentration.', 'Недостаток сна может привести к хронической усталости и плохой концентрации.', 'w'],
+      ['addicted to', '/əˈdɪktɪd tuː/', 'зависимый от', 'Some teenagers become addicted to social media and cannot stop checking their phones.', 'Некоторые подростки становятся зависимыми от соцсетей и не могут перестать проверять телефон.', 'c'],
+      ['cut down on', '/kʌt daʊn ɒn/', 'сократить потребление чего-либо', 'Doctors recommend that people cut down on sugar and salt.', 'Врачи рекомендуют сократить потребление сахара и соли.', 'p'],
+      ['recovery', '/rɪˈkʌvəri/', 'выздоровление, восстановление', 'After the operation, he needed several weeks for recovery.', 'После операции ему понадобилось несколько недель на восстановление.', 'w'],
+      ['get over', '/ɡet ˈəʊvə(r)/', 'оправиться от (болезни), преодолеть', 'It took me a week to get over a bad cold.', 'Мне понадобилась неделя, чтобы оправиться от сильной простуды.', 'p'],
+      ['stamina', '/ˈstæmɪnə/', 'выносливость', 'Long-distance running requires both physical strength and stamina.', 'Бег на длинные дистанции требует и физической силы, и выносливости.', 'w'],
+      ['moderate', '/ˈmɒdərət/', 'умеренный', 'Moderate exercise, such as cycling, is good for the heart.', 'Умеренные нагрузки, например езда на велосипеде, полезны для сердца.', 'w'],
+      ['sign up for', '/saɪn ʌp fɔː(r)/', 'записаться на (курс, секцию)', 'I am going to sign up for a swimming course next month.', 'Я собираюсь записаться на курс плавания в следующем месяце.', 'p'],
+      ['sedentary', '/ˈsedntri/', 'малоподвижный (образ жизни)', 'A sedentary lifestyle increases the risk of heart disease.', 'Малоподвижный образ жизни повышает риск сердечных заболеваний.', 'w']
+    ]
+  },
+  {
+    id: 'education',
+    title: 'Образование и профессии',
+    icon: '🎓',
+    subtitle: 'Школа, экзамены, карьера, будущая работа',
+    words: [
+      ['curriculum', '/kəˈrɪkjələm/', 'учебная программа', 'The school curriculum includes both compulsory and optional subjects.', 'Учебная программа включает как обязательные, так и факультативные предметы.', 'w'],
+      ['apply for', '/əˈplaɪ fɔː(r)/', 'подавать заявление (на место, грант)', 'Students can apply for a scholarship before the end of June.', 'Студенты могут подать заявление на стипендию до конца июня.', 'p'],
+      ['deadline', '/ˈdedlaɪn/', 'крайний срок', 'Make sure you meet the deadline for submitting your application.', 'Убедитесь, что вы соблюдаете крайний срок подачи заявления.', 'w'],
+      ['take notes', '/teɪk ˈnəʊts/', 'конспектировать', 'Students who take notes by hand remember more information.', 'Студенты, которые конспектируют от руки, запоминают больше информации.', 'c'],
+      ['higher education', '/ˌhaɪər edʒuˈkeɪʃn/', 'высшее образование', 'More than half of school leavers in the region enter higher education.', 'Более половины выпускников школ региона поступают в вузы.', 'c'],
+      ['hand in', '/hænd ɪn/', 'сдавать (работу преподавателю)', 'The teacher asked us to hand in our essays by Friday.', 'Учитель попросил сдать сочинения до пятницы.', 'p'],
+      ['vocational', '/vəʊˈkeɪʃənl/', 'профессионально-технический, прикладной', 'Vocational training prepares young people for a specific job.', 'Профессиональное обучение готовит молодых людей к конкретной работе.', 'w'],
+      ['keep up with', '/kiːp ʌp wɪð/', 'успевать за, не отставать от', 'It is hard to keep up with the group if you miss several lessons.', 'Трудно не отставать от группы, если пропустил несколько занятий.', 'p'],
+      ['admission', '/ədˈmɪʃn/', 'приём, зачисление', 'The university has raised its admission requirements for foreign languages.', 'Университет повысил требования к поступлению по иностранным языкам.', 'w'],
+      ['look up', '/lʊk ʌp/', 'искать (информацию, слово)', 'If you do not know a word, look it up in a dictionary.', 'Если не знаешь слово, посмотри его в словаре.', 'p'],
+      ['extracurricular', '/ˌekstrəkəˈrɪkjələ(r)/', 'внеучебный, факультативный', 'Extracurricular activities help students develop teamwork skills.', 'Внеучебные занятия помогают ученикам развивать навыки командной работы.', 'w'],
+      ['work experience', '/ˈwɜːk ɪkˌspɪəriəns/', 'опыт работы (стажировка)', 'Volunteering gives teenagers valuable work experience.', 'Волонтёрство даёт подросткам ценный опыт работы.', 'c'],
+      ['motivated', '/ˈməʊtɪveɪtɪd/', 'мотивированный, заинтересованный', 'Students are more motivated when they understand the practical value of a subject.', 'Ученики более мотивированы, когда понимают практическую ценность предмета.', 'w'],
+      ['drop out (of)', '/drɒp aʊt/', 'бросить учёбу, выбыть', 'He dropped out of university to start his own business.', 'Он бросил университет, чтобы открыть собственное дело.', 'p'],
+      ['read up on', '/riːd ʌp ɒn/', 'изучить вопрос по источникам', 'Before the interview, I read up on the company and its projects.', 'Перед собеседованием я изучил информацию о компании и её проектах.', 'p'],
+      ['revision', '/rɪˈvɪʒn/', 'повторение пройденного материала', 'Proper revision helps reduce the anxiety before the exam.', 'Правильное повторение помогает снизить тревогу перед экзаменом.', 'w'],
+      ['prospective', '/prəˈspektɪv/', 'будущий, потенциальный', 'Prospective students can attend an open day at the university in April.', 'Абитуриенты могут посетить день открытых дверей в университете в апреле.', 'w'],
+      ['show up', '/ʃəʊ ʌp/', 'появляться, приходить', 'Only half of the invited graduates showed up at the reunion.', 'На встречу выпускников пришла только половина приглашённых.', 'p']
+    ]
+  },
+  {
+    id: 'travel',
+    title: 'Путешествия и транспорт',
+    icon: '✈️',
+    subtitle: 'Поездки, транспорт, туризм, достопримечательности',
+    words: [
+      ['set off', '/set ɒf/', 'отправляться в путь', 'We set off early in the morning to avoid the traffic jams.', 'Мы отправились рано утром, чтобы избежать пробок.', 'p'],
+      ['destination', '/ˌdestɪˈneɪʃn/', 'пункт назначения, место поездки', 'According to the chart, Italy is the most popular destination among young travellers.', 'Согласно диаграмме, Италия — самое популярное направление среди молодых путешественников.', 'w'],
+      ['book a flight', '/bʊk ə ˈflaɪt/', 'забронировать билет на самолёт', 'It is cheaper to book a flight at least two months in advance.', 'Билет на самолёт дешевле забронировать хотя бы за два месяца.', 'c'],
+      ['get around', '/ɡet əˈraʊnd/', 'передвигаться (по городу), объезжать', 'The best way to get around a big city is by underground.', 'Лучший способ передвигаться по большому городу — метро.', 'p'],
+      ['accommodation', '/əˌkɒməˈdeɪʃn/', 'жильё, размещение', 'Many tourists prefer to book accommodation in the city centre.', 'Многие туристы предпочитают бронировать жильё в центре города.', 'w'],
+      ['delayed', '/dɪˈleɪd/', 'задержанный (по расписанию)', 'Our train was delayed for two hours because of the bad weather.', 'Наш поезд задержали на два часа из-за плохой погоды.', 'w'],
+      ['check in', '/tʃek ɪn/', 'регистрироваться (в аэропорту, отеле)', 'Passengers should check in online at least 24 hours before the flight.', 'Пассажирам следует зарегистрироваться онлайн хотя бы за 24 часа до вылета.', 'p'],
+      ['sightseeing', '/ˈsaɪtsiːɪŋ/', 'осмотр достопримечательностей', 'A guided tour is a good way to go sightseeing in an unfamiliar city.', 'Экскурсия с гидом — хороший способ осмотреть достопримечательности в незнакомом городе.', 'w'],
+      ['crowded', '/ˈkraʊdɪd/', 'переполненный, людный', 'The beaches are extremely crowded in August.', 'Пляжи в августе чрезвычайно переполнены.', 'w'],
+      ['see off', '/siː ɒf/', 'провожать (в дорогу)', 'My whole family came to the airport to see me off.', 'Вся моя семья приехала в аэропорт проводить меня.', 'p'],
+      ['affordable', '/əˈfɔːdəbl/', 'доступный по цене', 'Hostels offer affordable accommodation for students and backpackers.', 'Хостелы предлагают доступное жильё для студентов и бэкпекеров.', 'w'],
+      ['off the beaten track', '/ɒf ðə ˌbiːtn ˈtræk/', 'в стороне от проторённых дорог', 'Our trip was exciting because we travelled off the beaten track.', 'Наше путешествие было увлекательным, потому что мы ехали вдали от туристических маршрутов.', 'c'],
+      ['commute', '/kəˈmjuːt/', 'ездить на работу/учёбу (ежедневно)', 'It takes me forty minutes to commute to school by bus.', 'Дорога до школы на автобусе занимает у меня сорок минут.', 'w'],
+      ['look forward to', '/lʊk ˈfɔːwəd tuː/', 'с нетерпением ждать', 'I am looking forward to our trip to the mountains next summer.', 'Я с нетерпением жду нашей поездки в горы следующим летом.', 'p'],
+      ['itinerary', '/aɪˈtɪnərəri/', 'маршрут, план поездки', 'We planned a detailed itinerary for our five-day trip to Rome.', 'Мы составили подробный маршрут пятидневной поездки в Рим.', 'w'],
+      ['traffic jam', '/ˈtræfɪk dʒæm/', 'пробка, затор', 'Drivers lose hours every week because of traffic jams.', 'Водители теряют часы каждую неделю из-за пробок.', 'c'],
+      ['get away', '/ɡet əˈweɪ/', 'вырваться, уехать (отдохнуть)', 'Many city dwellers try to get away to the countryside at weekends.', 'Многие горожане стараются вырваться за город на выходные.', 'p'],
+      ['heritage', '/ˈherɪtɪdʒ/', 'наследие, достояние', 'The old town is a UNESCO World Heritage Site.', 'Старый город является объектом Всемирного наследия ЮНЕСКО.', 'w']
+    ]
+  },
+  {
+    id: 'nature',
+    title: 'Природа и экология',
+    icon: '🌿',
+    subtitle: 'Окружающая среда, климат, защита природы',
+    words: [
+      ['pollution', '/pəˈluːʃn/', 'загрязнение', 'Air pollution is one of the most serious problems in big cities.', 'Загрязнение воздуха — одна из самых серьёзных проблем больших городов.', 'w'],
+      ['renewable energy', '/rɪˌnjuːəbl ˈenədʒi/', 'возобновляемая энергия', 'The country is investing heavily in renewable energy such as wind and solar power.', 'Страна активно инвестирует в возобновляемую энергию, например ветровую и солнечную.', 'c'],
+      ['cut down', '/kʌt daʊn/', 'вырубать (деревья)', 'Thousands of hectares of forest are cut down every year.', 'Ежегодно вырубаются тысячи гектаров леса.', 'p'],
+      ['endangered species', '/ɪnˌdeɪndʒəd ˈspiːʃiːz/', 'исчезающие виды', 'The organisation protects endangered species such as the Amur tiger.', 'Организация защищает исчезающие виды, например амурского тигра.', 'c'],
+      ['waste', '/weɪst/', 'отходы; тратить впустую', 'Only a small part of household waste is recycled in some regions.', 'В некоторых регионах перерабатывается лишь малая часть бытовых отходов.', 'w'],
+      ['throw away', '/θrəʊ əˈweɪ/', 'выбрасывать', 'People throw away millions of plastic bottles every day.', 'Люди выбрасывают миллионы пластиковых бутылок каждый день.', 'p'],
+      ['climate change', '/ˈklaɪmət tʃeɪndʒ/', 'изменение климата', 'Climate change leads to more frequent floods and droughts.', 'Изменение климата приводит к более частым наводнениям и засухам.', 'c'],
+      ['give off', '/ɡɪv ɒf/', 'выделять (газ, тепло, свет)', 'Factories and cars give off harmful gases into the atmosphere.', 'Фабрики и автомобили выделяют вредные газы в атмосферу.', 'p'],
+      ['preserve', '/prɪˈzɜːv/', 'сохранять, оберегать', 'National parks were created to preserve unique landscapes.', 'Национальные парки созданы, чтобы сохранять уникальные ландшафты.', 'w'],
+      ['run out of', '/rʌn aʊt ɒv/', 'исчерпать запас чего-либо', 'The planet will soon run out of some natural resources.', 'На планете скоро исчерпаются некоторые природные ресурсы.', 'p'],
+      ['deforestation', '/diːˌfɒrɪˈsteɪʃn/', 'обезлесение, вырубка лесов', 'Deforestation destroys the natural habitats of many animals.', 'Вырубка лесов разрушает естественную среду обитания многих животных.', 'w'],
+      ['eco-friendly', '/ˌiːkəʊ ˈfrendli/', 'экологичный, дружественный к природе', 'More and more people choose eco-friendly products and packaging.', 'Всё больше людей выбирают экологичные товары и упаковку.', 'w'],
+      ['take part in', '/teɪk ˈpɑːt ɪn/', 'принимать участие в', 'Hundreds of volunteers took part in the clean-up of the local park.', 'Сотни волонтёров приняли участие в уборке местного парка.', 'p'],
+      ['drought', '/draʊt/', 'засуха', 'The drought ruined the harvest in the south of the country.', 'Засуха уничтожила урожай на юге страны.', 'w'],
+      ['look into', '/lʊk ˈɪntuː/', 'исследовать, изучать (вопрос)', 'Scientists are looking into ways to reduce plastic waste in the oceans.', 'Учёные изучают способы сократить пластиковые отходы в океанах.', 'p'],
+      ['footprint', '/ˈfʊtprɪnt/', 'след; углеродный след', 'Cycling instead of driving reduces your carbon footprint.', 'Езда на велосипеде вместо автомобиля сокращает ваш углеродный след.', 'w'],
+      ['come across', '/kʌm əˈkrɒs/', 'наталкиваться на, встречать', 'While cleaning the beach, we came across a lot of fishing nets.', 'Убирая пляж, мы наткнулись на множество рыболовных сетей.', 'p'],
+      ['threat', '/θret/', 'угроза', 'Plastic pollution is a serious threat to sea life.', 'Пластиковое загрязнение — серьёзная угроза для морской жизни.', 'w']
+    ]
+  },
+  {
+    id: 'science',
+    title: 'Наука и технологии',
+    icon: '🔬',
+    subtitle: 'Инновации, интернет, гаджеты, исследования',
+    words: [
+      ['breakthrough', '/ˈbreɪkθruː/', 'прорыв, крупное достижение', 'The discovery of a new vaccine was a major breakthrough in medicine.', 'Открытие новой вакцины стало крупным прорывом в медицине.', 'w'],
+      ['invention', '/ɪnˈvenʃn/', 'изобретение', 'The invention of the smartphone has changed the way we communicate.', 'Изобретение смартфона изменило то, как мы общаемся.', 'w'],
+      ['come up with', '/kʌm ʌp wɪð/', 'придумать, предложить (идею)', 'Scientists have come up with a new way to store solar energy.', 'Учёные придумали новый способ хранить солнечную энергию.', 'p'],
+      ['device', '/dɪˈvaɪs/', 'устройство, прибор', 'Most teenagers use several digital devices at the same time.', 'Большинство подростков используют несколько цифровых устройств одновременно.', 'w'],
+      ['carry out', '/ˈkæri aʊt/', 'проводить (исследование, эксперимент)', 'The researchers carried out a survey among 1,000 teenagers.', 'Исследователи провели опрос среди 1000 подростков.', 'p'],
+      ['artificial intelligence', '/ˌɑːtɪfɪʃl ɪnˈtelɪdʒəns/', 'искусственный интеллект', 'Artificial intelligence is already used in medicine and education.', 'Искусственный интеллект уже применяется в медицине и образовании.', 'c'],
+      ['research', '/rɪˈsɜːtʃ/', 'исследование, научная работа', 'Recent research shows that online learning can be as effective as traditional lessons.', 'Недавние исследования показывают, что онлайн-обучение может быть таким же эффективным, как традиционные уроки.', 'w'],
+      ['set up', '/set ʌp/', 'создавать, учреждать; настраивать', 'A group of students set up a robotics club at our school.', 'Группа учеников создала в нашей школе клуб робототехники.', 'p'],
+      ['accessible', '/əkˈsesəbl/', 'доступный', 'The internet has made information accessible to everyone.', 'Интернет сделал информацию доступной для всех.', 'w'],
+      ['figure out', '/ˈfɪɡər aʊt/', 'разобраться, вычислить', 'It took engineers months to figure out what had caused the error.', 'Инженерам понадобились месяцы, чтобы разобраться, что вызвало ошибку.', 'p'],
+      ['innovation', '/ˌɪnəˈveɪʃn/', 'инновация, нововведение', 'Constant innovation is necessary for companies to stay competitive.', 'Постоянные инновации необходимы компаниям, чтобы оставаться конкурентоспособными.', 'w'],
+      ['plug in', '/plʌɡ ɪn/', 'включать (в розетку), подключать', 'I plug in my phone every night so that it is charged in the morning.', 'Я подключаю телефон к зарядке каждый вечер, чтобы утром он был заряжен.', 'p'],
+      ['experiment', '/ɪkˈsperɪmənt/', 'эксперимент, опыт', 'The experiment proved that plants grow faster with enough light.', 'Эксперимент доказал, что растения растут быстрее при достаточном освещении.', 'w'],
+      ['rely on', '/rɪˈlaɪ ɒn/', 'полагаться на, зависеть от', 'Modern society relies heavily on digital technology.', 'Современное общество сильно зависит от цифровых технологий.', 'p'],
+      ['data', '/ˈdeɪtə/', 'данные', 'The survey data was collected from 2,000 respondents.', 'Данные опроса были собраны у 2000 респондентов.', 'w'],
+      ['switch off', '/swɪtʃ ɒf/', 'выключать (прибор)', 'Try to switch off your phone for an hour before going to bed.', 'Старайтесь выключать телефон за час до сна.', 'p'],
+      ['cutting-edge', '/ˌkʌtɪŋ ˈedʒ/', 'передовой, новейший', 'The laboratory is equipped with cutting-edge technology.', 'Лаборатория оснащена передовыми технологиями.', 'w'],
+      ['look up', '/lʊk ʌp/', 'искать (в интернете, справочнике)', 'Students often look up new words on their smartphones.', 'Ученики часто ищут новые слова в смартфонах.', 'p']
+    ]
+  },
+  {
+    id: 'culture',
+    title: 'Культура, искусство и СМИ',
+    icon: '🎭',
+    subtitle: 'Искусство, книги, кино, интернет-СМИ',
+    words: [
+      ['masterpiece', '/ˈmɑːstəpiːs/', 'шедевр', 'The novel is considered a masterpiece of Russian literature.', 'Роман считается шедевром русской литературы.', 'w'],
+      ['exhibition', '/ˌeksɪˈbɪʃn/', 'выставка', 'According to the survey, young people prefer interactive exhibitions.', 'Согласно опросу, молодёжь предпочитает интерактивные выставки.', 'w'],
+      ['put on (a play)', '/pʊt ɒn/', 'ставить (спектакль)', 'Our drama club put on a play based on a famous detective story.', 'Наш театральный кружок поставил спектакль по известному детективу.', 'p'],
+      ['broadcast', '/ˈbrɔːdkɑːst/', 'транслировать; эфирная передача', 'The concert was broadcast live to millions of viewers.', 'Концерт транслировался в прямом эфире для миллионов зрителей.', 'w'],
+      ['take up', '/teɪk ʌp/', 'увлечься, начать заниматься', 'She took up painting at the age of twelve and now studies art.', 'Она увлеклась живописью в двенадцать лет и теперь изучает искусство.', 'p'],
+      ['audience', '/ˈɔːdiəns/', 'аудитория, зрители', 'The film was a success because it attracted a young audience.', 'Фильм имел успех, потому что привлёк молодую аудиторию.', 'w'],
+      ['go on', '/ɡəʊ ɒn/', 'продолжаться', 'The festival goes on for three days and includes concerts and fairs.', 'Фестиваль длится три дня и включает концерты и ярмарки.', 'p'],
+      ['live performance', '/ˌlɪv pəˈfɔːməns/', 'живое выступление', 'Nothing can replace the atmosphere of a live performance.', 'Ничто не заменит атмосферу живого выступления.', 'c'],
+      ['turn into', '/tɜːn ˈɪntuː/', 'превращаться в', 'With the development of streaming, a simple hobby can turn into a profession.', 'С развитием стриминга простое увлечение может превратиться в профессию.', 'p'],
+      ['contemporary', '/kənˈtemprəri/', 'современный', 'The gallery displays contemporary art by young Russian artists.', 'Галерея выставляет современное искусство молодых российских художников.', 'w'],
+      ['broaden one’s horizons', '/ˈbrɔːdn wʌnz həˈraɪznz/', 'расширять кругозор', 'Reading classical literature broadens your horizons.', 'Чтение классической литературы расширяет кругозор.', 'c'],
+      ['come out', '/kʌm aʊt/', 'выходить (о фильме, книге)', 'The new film comes out next week and has already caused a lot of discussion.', 'Новый фильм выходит на следующей неделе и уже вызвал много обсуждений.', 'p'],
+      ['influence', '/ˈɪnfluəns/', 'влияние; влиять', 'Bloggers have a strong influence on the opinions of young people.', 'Блогеры сильно влияют на мнение молодёжи.', 'w'],
+      ['look up to', '/lʊk ʌp tuː/', 'восхищаться, брать пример с', 'Many teenagers look up to famous musicians and athletes.', 'Многие подростки берут пример с известных музыкантов и спортсменов.', 'p'],
+      ['entertainment', '/ˌentəˈteɪnmənt/', 'развлечение', 'The internet has become the main source of entertainment for many people.', 'Интернет стал главным источником развлечений для многих людей.', 'w'],
+      ['bring out', '/brɪŋ aʊt/', 'выпускать (альбом, книгу)', 'The band is going to bring out a new album in autumn.', 'Группа собирается выпустить новый альбом осенью.', 'p'],
+      ['review', '/rɪˈvjuː/', 'рецензия, отзыв', 'The film received positive reviews from critics.', 'Фильм получил положительные отзывы критиков.', 'w'],
+      ['breathtaking', '/ˈbreθteɪkɪŋ/', 'захватывающий дух', 'The performance was breathtaking, and the audience applauded for ten minutes.', 'Выступление было захватывающим, и публика аплодировала десять минут.', 'w']
+    ]
+  },
+  {
+    id: 'society',
+    title: 'Общество и волонтёрство',
+    icon: '🤝',
+    subtitle: 'Гражданская позиция, помощь, общественные инициативы',
+    words: [
+      ['volunteer', '/ˌvɒlənˈtɪə(r)/', 'волонтёр; работать волонтёром', 'Many students volunteer at local animal shelters at weekends.', 'Многие студенты по выходным работают волонтёрами в местных приютах для животных.', 'w'],
+      ['make a difference', '/meɪk ə ˈdɪfrəns/', 'изменить ситуацию к лучшему', 'Even small actions can make a difference to the environment.', 'Даже небольшие действия могут изменить ситуацию с экологией к лучшему.', 'c'],
+      ['charity', '/ˈtʃærəti/', 'благотворительность; благотворительная организация', 'The concert raised money for a local charity.', 'Концерт собрал деньги для местной благотворительной организации.', 'w'],
+      ['take part in', '/teɪk ˈpɑːt ɪn/', 'участвовать в', 'Students take part in community projects to help elderly people.', 'Ученики участвуют в общественных проектах, чтобы помогать пожилым людям.', 'p'],
+      ['get involved in', '/ɡet ɪnˈvɒlvd ɪn/', 'вовлекаться, участвовать в', 'Getting involved in volunteering helps young people gain confidence.', 'Участие в волонтёрстве помогает молодым людям обрести уверенность.', 'p'],
+      ['donate', '/dəʊˈneɪt/', 'жертвовать, передавать в дар', 'People donated clothes and books to families in need.', 'Люди пожертвовали одежду и книги нуждающимся семьям.', 'w'],
+      ['give up', '/ɡɪv ʌp/', 'отдавать, жертвовать (время, силы)', 'Volunteers give up their free time to help others.', 'Волонтёры жертвуют свободным временем, чтобы помогать другим.', 'p'],
+      ['community', '/kəˈmjuːnəti/', 'сообщество, местное общество', 'The project brought together people from different parts of the community.', 'Проект объединил людей из разных частей сообщества.', 'w'],
+      ['come forward', '/kʌm ˈfɔːwəd/', 'откликаться, выходить вперёд (с предложением помощи)', 'More than fifty people came forward to help after the flood.', 'После наводнения более пятидесяти человек откликнулись, чтобы помочь.', 'p'],
+      ['in need', '/ɪn ˈniːd/', 'нуждающийся', 'The charity provides hot meals for people in need.', 'Благотворительная организация обеспечивает горячим питанием нуждающихся.', 'c'],
+      ['set up', '/set ʌp/', 'основывать, организовывать', 'They set up a youth volunteer movement at their school.', 'Они организовали молодёжное волонтёрское движение в своей школе.', 'p'],
+      ['awareness', '/əˈweənəs/', 'осведомлённость, понимание', 'The campaign aims to raise awareness of environmental problems.', 'Кампания направлена на повышение осведомлённости об экологических проблемах.', 'w'],
+      ['rely on', '/rɪˈlaɪ ɒn/', 'полагаться на', 'Many elderly people rely on the help of their neighbours.', 'Многие пожилые люди полагаются на помощь соседей.', 'p'],
+      ['look after', '/lʊk ˈɑːftə(r)/', 'заботиться, присматривать', 'Teenagers can look after younger children while their parents are at work.', 'Подростки могут присматривать за младшими детьми, пока родители на работе.', 'p'],
+      ['solidarity', '/ˌsɒlɪˈdærəti/', 'солидарность, сплочённость', 'After the accident, the whole town showed solidarity with the victims.', 'После аварии весь город выразил солидарность с пострадавшими.', 'w'],
+      ['run out of', '/rʌn aʊt ɒv/', 'закончиться, исчерпать запас', 'The charity ran out of food and had to ask for more donations.', 'У благотворительной организации закончилась еда, и ей пришлось попросить о новых пожертвованиях.', 'p'],
+      ['join in', '/dʒɔɪn ɪn/', 'присоединяться (к занятию)', 'Anyone can join in the clean-up, even for an hour.', 'К уборке может присоединиться каждый, даже на час.', 'p'],
+      ['rewarding', '/rɪˈwɔːdɪŋ/', 'благодарный, приносящий удовлетворение', 'Working with children is difficult but extremely rewarding.', 'Работа с детьми трудна, но чрезвычайно благодарна.', 'w']
+    ]
+  }
+];
